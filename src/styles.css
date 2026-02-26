@@ -1,0 +1,276 @@
+:root {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: #dbe7ff;
+  background: #050914;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top right, #152238, #050914 45%);
+  color: #dbe7ff;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+.app-shell {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.topbar p {
+  margin-top: 6px;
+  color: #8ea6cc;
+}
+
+.badge {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #172033;
+  color: #8fb5ff;
+  border: 1px solid #24344f;
+  font-size: 0.82rem;
+}
+
+.status-error {
+  color: #fca5a5;
+  background: #2a1215;
+  border: 1px solid #5f1f29;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+}
+
+.panel {
+  background: #0b1322;
+  border: 1px solid #1d2a43;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.panel h2 {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.panel h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.strategy-panel .form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+label {
+  font-size: 0.82rem;
+  color: #98adcf;
+  display: grid;
+  gap: 6px;
+}
+
+.button-label {
+  align-self: end;
+}
+
+.range-label {
+  align-self: end;
+}
+
+.range-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.range-button {
+  background: #15233b;
+  border: 1px solid #2b3f63;
+  color: #dbe7ff;
+  border-radius: 8px;
+  padding: 8px 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.range-button.active {
+  background: #1d4ed8;
+  border-color: #3263de;
+  color: #f8fbff;
+}
+
+.range-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+input {
+  width: 100%;
+  background: #0f1b30;
+  border: 1px solid #27385b;
+  color: #e2ebff;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.load-button {
+  width: 100%;
+  background: #1d4ed8;
+  border: 1px solid #3263de;
+  color: #f8fbff;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary-button {
+  width: 100%;
+  background: #15233b;
+  border: 1px solid #2b3f63;
+  color: #dbe7ff;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.load-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.optimizer-box {
+  margin-top: 12px;
+  border-top: 1px solid #1d2a43;
+  padding-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.optimizer-box p {
+  color: #8ea6cc;
+  font-size: 0.85rem;
+}
+
+.optimizer-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.optimizer-result {
+  color: #b7f0d0;
+  background: #12271f;
+  border: 1px solid #225437;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.metric-card {
+  background: #0e1728;
+  border: 1px solid #1f2f4d;
+  border-radius: 12px;
+  padding: 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.metric-card span {
+  color: #8ea6cc;
+  font-size: 0.8rem;
+}
+
+.metric-card strong {
+  font-size: 1.05rem;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.chart-grid .panel:last-child {
+  grid-column: span 2;
+}
+
+.chart-wrap {
+  height: 280px;
+}
+
+.trades-table-wrap {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  padding: 8px;
+  border-bottom: 1px solid #1c2a44;
+  text-align: left;
+}
+
+th {
+  color: #8ea6cc;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.pos {
+  color: #34d399;
+}
+
+.neg {
+  color: #f87171;
+}
+
+@media (max-width: 980px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-grid .panel:last-child {
+    grid-column: auto;
+  }
+}

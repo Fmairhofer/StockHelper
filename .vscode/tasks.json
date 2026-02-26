@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run StockHelper Dev Server",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/c",
+				"\"C:\\Program Files\\nodejs\\npm.cmd\" run dev"
+			],
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
